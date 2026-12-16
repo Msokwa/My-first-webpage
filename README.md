@@ -13,9 +13,21 @@ A simple Python program that lets you enter expenses, displays them, and calcula
 
 - Python 3
 
+
 ## How to run
 
 Open a terminal in this folder and run:
 
 ```bash
 python expenses.py
+
+
+
+Enter an expense, or type 'done': 12.50
+Enter an expense, or type 'done': 4
+Enter an expense, or type 'done': done
+
+Your expenses:
+$12.50
+$4.00
+Total expenses: $16.50
