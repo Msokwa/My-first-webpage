@@ -22,6 +22,8 @@ Open a terminal in this folder and run:
 python expenses.py
 
 
+Enter an expense amount when asked. Type done when you have finished
+
 
 Enter an expense, or type 'done': 12.50
 Enter an expense, or type 'done': 4
